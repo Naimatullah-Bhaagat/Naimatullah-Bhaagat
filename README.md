@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Naimatullah 👋
 
-<!--
-**Naimatullah-Bhaagat/Naimatullah-Bhaagat** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Aspiring Computer Science Student  
+💻 Python & C++ Programmer  
+📊 Data Analysis Enthusiast  
+🌍 Preparing for International Scholarship  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔧 Skills
+- Python Programming
+- C++ Programming
+- Data Analysis (Pandas, CSV Handling)
+- Problem Solving
+- Basic Algorithms
+
+---
+
+## 📜 Certifications
+- Certificate in Information Technology (CIT)
+- Python for Data Science
+- C++ Programming
+
+---
+
+## 🚀 Projects (In Progress)
+- Personal Finance Tracker (Python)
+- AI Resume Analyzer (Python)
+- Bank Management System (C++)
+
+---
+
+## 🎯 Goal
+To pursue a Bachelor's degree in Computer Science and contribute to innovative software solutions worldwide.
